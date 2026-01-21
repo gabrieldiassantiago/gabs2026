@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>gabriel dias santiago</title>
+<meta name="description" content="sobre criar coisas que importam.">
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600&display=swap');
+  
+  body {
+    font-family: 'Libre Baskerville', serif;
+  }
+  
+  .signature {
+    font-family: 'Brush Script MT', cursive;
+    font-style: italic;
+  }
+
+  body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0.03;
+    z-index: -1;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+  }
+
+  ::selection {
+    background-color: #3b82f6;
+    color: white;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  input:focus {
+    outline: none;
+  }
+</style>
+</head>
+<body class="bg-[#fafaf9] text-neutral-800 antialiased">
+  
+  <div class="min-h-screen flex items-start md:items-center justify-center px-4 py-16 md:py-12">
+    <main class="max-w-[680px] w-full">
+      
+      <header class="mb-20 md:mb-24">
+        <h1 class="text-4xl md:text-5xl italic font-normal text-neutral-600 tracking-tight text-center lowercase">
+          em construção
+        </h1>
+      </header>
+
+      <article class="space-y-7 text-[19px] md:text-[21px] leading-[1.7] text-neutral-700">
+        
+        <p>
+          você já assistiu um filme que mudou como você pensa? não porque te ensinou algo explícito, mas porque te mostrou uma forma diferente de ver as coisas. é disso que eu gosto — de histórias que te fazem <strong class="font-bold text-neutral-900">sentir e pensar ao mesmo tempo</strong>.
+        </p>
+
+        <p>
+          eu não faço filmes. mas aprendo muito com eles. sobre ritmo. sobre intenção. sobre como contar algo de um jeito que importa. e percebi que essas lições se aplicam a tudo — inclusive ao que eu faço com tecnologia.
+        </p>
+
+        <p>
+          porque no fundo, construir um bom sistema é parecido com contar uma boa história. tem que fazer sentido. tem que ter propósito. <strong class="font-bold text-neutral-900">tem que respeitar quem tá do outro lado</strong>.
+        </p>
+
+        <p>
+          mas a cultura de dev hoje em dia? é tóxica pra caralho. todo mundo performando. todo mundo fingindo que sabe tudo. todo mundo copiando projeto do youtube e botando no portfólio como se fosse original. <strong class="font-bold text-neutral-900">todo mundo mais preocupado em parecer foda do que em resolver problema real</strong>.
+        </p>
+
+        <p>
+          cansei de ver galera aprendendo framework novo toda semana só porque tá na moda. de projeto que existe só pra encher github. de gente que programa há 6 meses dando aula pra quem programa há 3. de <strong class="font-bold text-neutral-900">linkedin virando teatro</strong> onde ninguém é autêntico.
+        </p>
+
+        <p>
+          eu não quero fazer parte disso. não quero construir só pra ter o que postar. não quero aprender só pra adicionar mais uma logo colorida no currículo. <strong class="font-bold text-neutral-900">quero criar coisas que resolvem problemas reais</strong>. que facilitam a vida de alguém. que quando a pessoa usa, sente que teve gente pensando do outro lado.
+        </p>
+
+        <p>
+          ainda tô descobrindo muita coisa. sobre tecnologia, sobre o que realmente importa, sobre como não se perder no meio de tanto barulho. não tenho todas as respostas, e diferente da galera no twitter, <strong class="font-bold text-neutral-900">eu admito isso</strong>.
+        </p>
+
+        <p>
+          esse espaço vai ser sobre isso. sobre criar com intenção. sobre tecnologia feita pra gente, não pra impressionar recrutador. sobre processo exposto, fracasso incluído. <strong class="font-bold text-neutral-900">sem filtro, sem teatro, sem bullshit</strong>.
+        </p>
+
+        <p>
+          porque já tem gente demais fingindo. eu prefiro ser real.
+        </p>
+
+      </article>
+
+      <div class="mt-16 mb-12">
+        <div class="signature text-6xl md:text-7xl text-neutral-600 lowercase">
+          gabriel santiago
+        </div>
+      </div>
+
+      <div class="w-12 h-[1px] bg-neutral-300 my-12"></div>
+
+      <dl class="space-y-1.5 text-[15px] text-neutral-600 mb-12 lowercase">
+        <dt class="font-semibold text-neutral-800">gabriel</dt>
+        <dd>lorena, sp</dd>
+        <dd class="mt-3">
+          <a href="mailto:seu.email@exemplo.com" class="text-neutral-700 hover:text-neutral-900 underline decoration-neutral-400 decoration-1 underline-offset-2 transition-colors">
+            seu.email@exemplo.com
+          </a>
+        </dd>
+      </dl>
+
+      <div class="bg-white/50 border border-neutral-200 rounded-sm p-8 md:p-10 mt-16">
+        <p class="text-[17px] leading-relaxed text-neutral-700 mb-6">
+          <strong class="font-semibold text-neutral-800">p.s.</strong> se isso fez sentido pra você, deixa teu email aí. sem firula, sem newsletter genérica. só vou te chamar quando tiver algo real pra mostrar.
+        </p>
+
+        <form class="flex flex-col sm:flex-row gap-3" name="subscribe-form">
+          <input 
+            type="email" 
+            name="EMAIL"
+            placeholder="seu@email.com"
+            class="flex-1 px-4 py-3.5 text-[15px] border border-neutral-300 focus:border-neutral-400 focus:ring-1 focus:ring-neutral-400 bg-white transition-all duration-200 rounded-sm lowercase"
+            required
+          >
+          <button 
+            type="submit"
+            class="px-8 py-3.5 bg-neutral-900 hover:bg-neutral-800 text-white text-[15px] font-medium transition-all duration-200 rounded-sm flex items-center justify-center gap-2 group lowercase"
+            aria-label="inscrever"
+          >
+            <span>enviar</span>
+            <span class="text-lg group-hover:translate-x-0.5 transition-transform">→</span>
+          </button>
+        </form>
+      </div>
+
+    </main>
+  </div>
+
+</body>
+</html>
